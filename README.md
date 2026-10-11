@@ -1,7 +1,7 @@
 # ROBIN DAVIS | GAME DESIGNER & ~~APP~~ DEVELOPER
-I'm a **game design and development** student, and my ultimate goal is to use games as a medium for storytelling while scratching that itch for technical problem solving. I also want to explore broader cross-platform software development.
+I'm a **game design and development** student, and I want to use games as a medium for storytelling while scratching that itch for technical problem solving. I also want to explore cross-platform software development in C# and/or Rust.
 
-`Godot` `Unity` `GitHub` `VSCode` `Krita` ~~`Blender`~~ `Audacity` ~~`Ardour`~~ | ~~`Rust`~~ ~~`Python`~~ ~~`C#`~~ | ~~`HTML`~~ ~~`CSS`~~ ~~`JavaScript`~~ | `Git` ~~`Bash`~~
+`Godot` `Unity` `VSCode` | ~~`Rust`~~ `Python` `C#` | `Git` `Bash`
 
 ---
 
