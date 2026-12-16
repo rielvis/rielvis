@@ -1,6 +1,6 @@
 # ROBIN DAVIS | INTERACTIVE MEDIA & TECHNOLOGY
 
-[`@rielvis`](https://linktr.ee/rielvis) `they/them` `programmer` ~~`artist`~~ ~~`musician`~~ `writer`
+[`@rielvis`](https://linktr.ee/rielvis) `they/them` `programmer` `writer` ~~`artist`~~ ~~`musician`~~ 
 
 | LANGS | CLOUD & TOOLS | ENGINES
 |-|-|-|
@@ -10,15 +10,16 @@
 
 Hiya! I'm a game design student specialising in computer science and software development.
 
+Currently exploring `Rust` for wider software development...
+
 ---
 
-### Highlight Projects & Contributions
+### Projects & Contributions
 
-| Status | Name | Info | Tech |
-|-|-|-|-:|
-|🌱|[**Game Design Theory**](https://github.com/rielvis/game-design-theory)| A public write-up of everything I've learned prior to and during my game development career. | Markdown |
-|📦|[**Microgame Collection**](https://github.com/rielvis/MOD010307_GitHub_Portfolio)| A collection of minigames to practice and demonstrate essential programming skills. | C#, Unity |
-|📦|[**AR Prototype**]()| A simple prototype demonstrating a camera-based augmented reality pass-and-play puzzle. | C#, Unity |
+| Status | Name | Info | Contribution | Stack |
+|-|-|-|-:|-:|
+|🌱|[**Game Design Theory**](https://github.com/rielvis/game-design-theory)| A public write-up of everything I've learned prior to and during my game development career. | Author | Markdown |
+|📦|[**Microgame Collection**](https://github.com/rielvis/MOD010307_GitHub_Portfolio)| A collection of minigames to practice and demonstrate essential programming skills. | Author | C#, Unity |
 
 | 🚧 = *In Progress* | 🚀 = *Live & Active* | 🛠️ = *In Maintenance* | 📦 = *Completed* | 🌱 = *Living Resource* |
 |-:|-:|-:|-:|-:|
