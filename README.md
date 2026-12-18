@@ -2,17 +2,15 @@
 
 [`@rielvis`](https://linktr.ee/rielvis) `they/them` `programmer` `writer` ~~`artist`~~ ~~`musician`~~ 
 
-| LANGS | CLOUD & TOOLS | ENGINES
-|-|-|-|
-| ~~`Rust`~~ ~~`C++`~~ `C#`| `Visual Studio Code` `Copilot` `GitHub` | `Unity` `Godot`|
+| LANGS | FRAMEWORKS | CLOUD & TOOLS | GAME ENGINES |
+|-|-|-|-|
+| ~~`Rust`~~ `C#` | ~~`egui`~~ ~~`Dioxus`~~ | `Visual Studio Code` `Copilot` `GitHub` | `Unity` `Godot` |
 
 ---
 
 Hiya! I'm a game design student specialising in computer science and software development.
 
-Currently exploring `Rust` for wider software development...
-
----
+Currently exploring software engineering principles for wider app development in `Rust` with `egui`/`Dioxus`.
 
 ### Projects & Contributions
 
