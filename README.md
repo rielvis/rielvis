@@ -22,8 +22,3 @@ Currently exploring software engineering principles for wider app development in
 | 🚧 = *In Progress* | 🚀 = *Live & Active* | 🛠️ = *In Maintenance* | 📦 = *Completed* | ⭐ = *Special* |
 |-:|-:|-:|-:|-:|
 | ...is early in development and working towards a v1.0 release. | ...has reached a v1.0 release and is actively evolving. | ...is stable with occasional bug fixes and minor updates. | ...is complete and no longer receiving updates. | ...is a special non-code project. |
-
----
-
-#### *AI Declaration*
-*Artificial intelligence tools may be strictly used in the development of projects for technical research, fault debugging, and code-feature assistance. Outputs will always be humanly tested and reviewed before implementation.*
