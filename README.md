@@ -8,9 +8,9 @@
 
 ---
 
-Hiya! I'm a game design student specialising in computer science and software development.
+Hiya! I'm a game design student specialising in computer science and software engineering.
 
-Currently exploring software engineering principles for wider app development in `Rust` with `egui`/`Dioxus`.
+---
 
 ### Projects & Contributions
 
